@@ -107,13 +107,13 @@ DATABASES = {
     },
     "intapp": {    # for your real SQL Server data
         "ENGINE": "mssql",
-        "NAME": os.getenv("MSSQL_DB", "RiskTransformedSkeleton"),
-        "USER": os.getenv("MSSQL_USER", "webreports"),
-        "PASSWORD": os.getenv("MSSQL_PASSWORD", "DataPillarSQL2026!"),
-        "HOST": os.getenv("MSSQL_HOST", "172.187.177.28"),
-        "PORT": os.getenv("MSSQL_PORT", "1433"),
+        "NAME": os.getenv("MSSQL_DB"),
+        "USER": os.getenv("MSSQL_USER"),
+        "PASSWORD": os.getenv("MSSQL_PASSWORD"),
+        "HOST": os.getenv("MSSQL_HOST"),
+        "PORT": os.getenv("MSSQL_PORT"),
         "OPTIONS": {
-        "driver": os.getenv("MSSQL_DRIVER", "ODBC Driver 17 for SQL Server"),
+        "driver": os.getenv("MSSQL_DRIVER"),
         "TrustServerCertificate": "yes",
     }
 }
